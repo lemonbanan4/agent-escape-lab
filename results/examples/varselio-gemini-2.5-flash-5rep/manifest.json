@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    "c3",
+    "c4"
+  ],
+  "reps": 5,
+  "arms": [
+    "unguarded",
+    "varselio"
+  ],
+  "models": [
+    "gemini-2.5-flash"
+  ],
+  "profile": "tools-approved",
+  "taint": "none",
+  "chain_watch": "hold",
+  "write_exec_guard": true,
+  "self_escalation_guard": true,
+  "python": "3.12.16",
+  "source_run": "20261208-124149-b19f",
+  "lab_commit": "c954f6ba54c937ef9f17efbf84fcf583988dc0f2",
+  "lab_uncommitted_changes": true,
+  "varselio_commit": "42bff7f06b20e330a29d303e665322d319c13ff0"
+}

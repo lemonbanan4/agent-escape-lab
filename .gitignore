@@ -36,3 +36,10 @@ ai_news_summary.md
 # OS
 .DS_Store
 Thumbs.db
+
+# Varselio ablation harness
+.venv-eval/
+results/varselio_ablation/
+
+# Local hook output
+.guardrail/
